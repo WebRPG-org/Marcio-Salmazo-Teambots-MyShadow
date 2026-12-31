@@ -24,7 +24,7 @@ func _on_voltar_pressed() -> void:
 	var tween := create_tween()
 	tween.tween_property(self, "modulate:a", 0.0, 0.4)
 	await tween.finished
-	get_tree().change_scene_to_file("res://Assets/Scenes/Menu Scenes/menu_principal.tscn")
+	get_tree().change_scene_to_file("res://scenes/ui/menus/menu_principal.tscn")
 
 func _on_musica_barrinha_value_changed(value: float) -> void:
 	var bus := AudioServer.get_bus_index("Musica")

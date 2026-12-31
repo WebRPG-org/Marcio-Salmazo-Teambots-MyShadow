@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dlfpjxl74cbtm"]
 
 [ext_resource type="Script" uid="uid://c3o8of42014t4" path="res://scenes/ui/menus/menu_principal.gd" id="1_qa2y2"]
-[ext_resource type="Texture2D" uid="uid://ck2nndrrj3s27" path="res://assets/sprites/Menu Assets/FundoPrincipalMyShadow.jpeg" id="1_xc8du"]
-[ext_resource type="FontFile" uid="uid://c8x6375qfte82" path="res://assets/sprites/Menu Assets/Grim_CreeperFonteTerror.ttf" id="2_xc8du"]
+[ext_resource type="Texture2D" uid="uid://deg83kjfx8dpg" path="res://assets/sprites/Menus/FundoPrincipalMyShadow.jpeg" id="2_1e0j1"]
+[ext_resource type="FontFile" uid="uid://cir6gpk4abd7u" path="res://assets/fonts/Grim_CreeperFonteTerror.ttf" id="3_o0pl7"]
 
 [node name="MenuPrincipal" type="Control" unique_id=470997052]
 layout_mode = 3
@@ -20,41 +20,41 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_xc8du")
+texture = ExtResource("2_1e0j1")
 expand_mode = 1
 stretch_mode = 6
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=319882532]
 layout_mode = 0
-offset_left = 240.0
-offset_top = 283.0
-offset_right = 448.0
-offset_bottom = 618.0
+offset_left = 259.0
+offset_top = 373.0
+offset_right = 529.0
+offset_bottom = 721.0
 
 [node name="Iniciar" type="Button" parent="VBoxContainer" unique_id=1813299035]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_xc8du")
+theme_override_fonts/font = ExtResource("3_o0pl7")
 theme_override_font_sizes/font_size = 55
 text = "INICIAR"
 flat = true
 
 [node name="opcoes" type="Button" parent="VBoxContainer" unique_id=1212028808]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_xc8du")
+theme_override_fonts/font = ExtResource("3_o0pl7")
 theme_override_font_sizes/font_size = 55
 text = "OPÇÕES"
 flat = true
 
 [node name="Creditos" type="Button" parent="VBoxContainer" unique_id=1166830182]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_xc8du")
+theme_override_fonts/font = ExtResource("3_o0pl7")
 theme_override_font_sizes/font_size = 55
 text = "CRÉDITOS"
 flat = true
 
 [node name="SairDoJogo" type="Button" parent="VBoxContainer" unique_id=318505893]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_xc8du")
+theme_override_fonts/font = ExtResource("3_o0pl7")
 theme_override_font_sizes/font_size = 55
 text = "SAIR"
 flat = true

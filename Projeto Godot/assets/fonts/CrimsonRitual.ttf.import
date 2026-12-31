@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cidyv7lha3cum"
-path="res://.godot/imported/Pixelta.ttf-391ea299f7f7ec5dd03fbccacbb1adfb.fontdata"
+uid="uid://bnc0uxi04wljv"
+path="res://.godot/imported/CrimsonRitual.ttf-efd95bcc056188932f270422e6954f91.fontdata"
 
 [deps]
 
-source_file="res://scenes/ui/fonts/Pixelta.ttf"
-dest_files=["res://.godot/imported/Pixelta.ttf-391ea299f7f7ec5dd03fbccacbb1adfb.fontdata"]
+source_file="res://assets/fonts/CrimsonRitual.ttf"
+dest_files=["res://.godot/imported/CrimsonRitual.ttf-efd95bcc056188932f270422e6954f91.fontdata"]
 
 [params]
 

@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bnc0uxi04wljv"
-path="res://.godot/imported/CrimsonRitual.ttf-37b49d31c86094d6d29a60e5895c9cff.fontdata"
+uid="uid://b8grscn4rt57d"
+path="res://.godot/imported/Nightcore Demo.ttf-ff800ea9e94a509acf889ebffbf2ca28.fontdata"
 
 [deps]
 
-source_file="res://scenes/ui/fonts/CrimsonRitual.ttf"
-dest_files=["res://.godot/imported/CrimsonRitual.ttf-37b49d31c86094d6d29a60e5895c9cff.fontdata"]
+source_file="res://assets/fonts/Nightcore Demo.ttf"
+dest_files=["res://.godot/imported/Nightcore Demo.ttf-ff800ea9e94a509acf889ebffbf2ca28.fontdata"]
 
 [params]
 

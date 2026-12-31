@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://b8grscn4rt57d"
-path="res://.godot/imported/Nightcore Demo.ttf-ee8233e20397607d077f60e6c39408e0.fontdata"
+uid="uid://cidyv7lha3cum"
+path="res://.godot/imported/Pixelta.ttf-58f01370be0d0fadb7e6076540908677.fontdata"
 
 [deps]
 
-source_file="res://scenes/ui/fonts/Nightcore Demo.ttf"
-dest_files=["res://.godot/imported/Nightcore Demo.ttf-ee8233e20397607d077f60e6c39408e0.fontdata"]
+source_file="res://assets/fonts/Pixelta.ttf"
+dest_files=["res://.godot/imported/Pixelta.ttf-58f01370be0d0fadb7e6076540908677.fontdata"]
 
 [params]
 

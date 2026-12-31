@@ -19,13 +19,13 @@ func _on_sair_do_jogo_pressed() -> void:
 	get_tree().quit()
 
 func _on_creditos_pressed() -> void:
-		get_tree().change_scene_to_file("res://Assets/Scenes/Menu Scenes/creditos.tscn")
+		get_tree().change_scene_to_file("res://scenes/ui/menus/creditos.tscn")
 
 func _on_opcoes_pressed() -> void:
 	var tween := create_tween()
 	tween.tween_property(self, "modulate:a", 0.0, 0.3)
 	await tween.finished
-	get_tree().change_scene_to_file("res://Assets/Scenes/Menu Scenes/opcoes.tscn")
+	get_tree().change_scene_to_file("res://scenes/ui/menus/opcoes.tscn")
 
 func _on_iniciar_pressed() -> void:
-	get_tree().change_scene_to_file("res://Assets/Scenes/Startup.tscn")
+	get_tree().change_scene_to_file("res://scenes/cutscenes/Startup.tscn")

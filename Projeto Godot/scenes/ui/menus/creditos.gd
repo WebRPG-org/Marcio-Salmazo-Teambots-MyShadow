@@ -12,4 +12,4 @@ func _process(_delta: float) -> void:
 
 
 func _on_voltar_pressed() -> void:
-	get_tree().change_scene_to_file("res://Assets/Scenes/Menu Scenes/menu_principal.tscn")
+	get_tree().change_scene_to_file("res://scenes/ui/menus/menu_principal.tscn")
