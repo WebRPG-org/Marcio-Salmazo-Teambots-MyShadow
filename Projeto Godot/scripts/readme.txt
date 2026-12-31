@@ -1,0 +1,2 @@
+- Se o script controla um objeto ou uma cena específica, fica junto dela.
+- Se representa um sistema ou componente reutilizável, fica em scripts/.
